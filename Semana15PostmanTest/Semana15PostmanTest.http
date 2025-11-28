@@ -1,0 +1,6 @@
+@Semana15PostmanTest_HostAddress = http://localhost:5167
+
+GET {{Semana15PostmanTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
